@@ -17,7 +17,6 @@ This repository is a central workspace for the entire course. It is designed to 
 | Section | Description |
 |---|---|
 | `assignments/` | Course assignments and homework |
-| `labs/` | Practical laboratory exercises |
 | `projects/` | Individual and group projects |
 | `datasets/` | Dataset descriptions, download instructions, and small permitted samples |
 | `models/` | Saved model checkpoints and model documentation |
@@ -42,17 +41,6 @@ deep-learning-course/
 │   ├── assignment-04/
 │   └── assignment-05/
 │
-├── lectures/
-│   ├── lecture-01/
-│   ├── lecture-02/
-│   ├── lecture-03/
-│   ├── lecture-04/
-│   └── lecture-05/
-│
-├── labs/
-│   ├── lab-01/
-│   ├── lab-02/
-│   └── lab-03/
 │
 ├── projects/
 │   ├── project-01/
