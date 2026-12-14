@@ -1,0 +1,15 @@
+# Common Deep Learning course dependencies
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+jupyterlab
+ipykernel
+torch
+torchvision
+torchaudio
+tqdm
+
+# Install task-specific dependencies in the relevant assignment/project
+# folder rather than adding every possible package here.
