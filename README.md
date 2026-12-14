@@ -1,2 +1,2 @@
 # Deep-Learnin-Project
-Deep Learning Course — Assignments, Labs, Lectures and Projects
+Deep Learning Course — Assignments and Projects
