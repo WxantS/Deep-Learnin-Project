@@ -1,12 +1,12 @@
 # Deep Learning — Course Repository
 
-A personal academic repository for organizing coursework, assignments, lecture notes, laboratory exercises, experiments, and projects for the **Deep Learning** course.
+A personal academic repository for organizing coursework, assignments and projects for the **Deep Learning** course.
 
-> **Student:** [Your Name]  
-> **University:** [Your University]  
+> **Students:** Murzaspayev Alisher , Zhanazhanov Nursultan  
+> **University:** Astana IT University  
 > **Course:** Deep Learning  
 > **Academic Year:** [2026–2027]  
-> **Semester:** [Semester]
+> **Trimester:** 2
 
 ---
 
@@ -17,7 +17,6 @@ This repository is a central workspace for the entire course. It is designed to 
 | Section | Description |
 |---|---|
 | `assignments/` | Course assignments and homework |
-| `lectures/` | Lecture notes, summaries, and examples |
 | `labs/` | Practical laboratory exercises |
 | `projects/` | Individual and group projects |
 | `datasets/` | Dataset descriptions, download instructions, and small permitted samples |
@@ -101,16 +100,6 @@ project-name/
 └── report/
 ```
 
-### Lectures
-
-Suggested contents:
-
-```text
-lecture-01/
-├── notes.md
-├── examples.ipynb
-└── resources.md
-```
 
 ## Environment Setup
 
@@ -172,12 +161,11 @@ Update this table as the semester progresses.
 | Assignment 01 | Not started | |
 | Assignment 02 | Not started | |
 | Assignment 03 | Not started | |
-| Lectures | In progress | Add lecture folders as needed |
 | Labs | Not started | |
 | Final project | Not started | |
 
 ## Contact
 
-**Student:** [Your Name]  
+**Students:** Murzaspayev Alisher , Zhanazhanov Nursultan 
 **Course:** Deep Learning  
-**Institution:** [Your University]
+**Institution:** AITU
